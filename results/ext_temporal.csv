@@ -1,0 +1,3 @@
+split,train_repos,test_repos,accuracy,ci_low,ci_high,cutoff_date
+temporal,638.0,160,0.8785,0.8477,0.8983,2026-11-18
+grouped_random,,160,0.9037,,,

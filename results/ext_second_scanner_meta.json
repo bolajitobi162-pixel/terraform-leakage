@@ -1,0 +1,8 @@
+{
+  "kappa": 0.1888,
+  "raw_agreement": 0.5767,
+  "checkov_fail": 0.5285,
+  "trivy_fail": 0.1166,
+  "n_rows": 52489,
+  "n_test": 8384
+}

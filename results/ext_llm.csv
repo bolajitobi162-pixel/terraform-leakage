@@ -1,0 +1,4 @@
+model,n,accuracy
+random_forest,512,0.9102
+llm,512,0.6875
+resource_type_baseline,512,0.8633
