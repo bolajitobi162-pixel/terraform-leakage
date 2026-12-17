@@ -18,17 +18,21 @@ code/
   results/     All ext_*.csv result files and metadata.
 ```
 
+
 ## Environment
 
-- Python 3.10
-- `scikit-learn` 1.7.2, `pandas` 2.3.3, `numpy` 2.2.6, `matplotlib`
-- `pip install -r requirements.txt`
+Two environments were used, and the released results reflect both:
+
+- **Main experiments (RQ1-RQ3):** Python 3.13, scikit-learn 1.9.
+- **Further analyses (second scanner, temporal, disagreement, LLM baseline):** Python 3.10, scikit-learn 1.7.2, pandas 2.3.3, numpy 2.2.6, matplotlib. Install with `pip install -r requirements.txt`.
+
+The two environments agree on the corrected model to within a decimal point (0.909 vs 0.910 on the fixed split), so the version difference does not affect the conclusions.
 
 External tools used to build the labels (not Python packages):
 
-- **Checkov** version: 3.3.8 for the primary labels.
-- **Trivy** 0.77.0 for the second-scanner analysis: `trivy config --misconfig-scanners terraform --format json <repo>`.
-- **Google Gemini 3.5 Flash-Lite** (zero-shot) for the language-model baseline; the prompt is in `src/run_gemini.py`. The 512-resource sample size was set by the free-tier daily request quota.
+- **Checkov 3.3.8** for the primary labels (scanned July 2026).
+- **Trivy 0.77.0** for the second-scanner analysis: `trivy config --misconfig-scanners terraform --format json <repo>`.
+- **Google Gemini 3.5 Flash-Lite** (zero-shot) for the language-model baseline; the prompt is in `src/run_gemini.py`. The 512-resource sample was set by the free daily request quota.
 
 ## Reproducing the main results (RQ1-RQ3)
 
